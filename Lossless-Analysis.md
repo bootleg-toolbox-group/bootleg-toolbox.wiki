@@ -30,12 +30,12 @@ Click a verdict in the Source column to open its report. At the top, the verdict
 - **Noise floor above the cutoff**: a lossy file converted back leaves digital silence there, while a tuner or sound card adds steady hiss after any encoder.
 - **19 kHz FM stereo pilot**: if the tone is there, the show was recorded off air, and its exact frequency measures the tape speed.
 - **Stereo width**: how far the difference channel sits below the sum; concert mixes usually sit 4 to 10 dB below, and 20 dB or more is nearly mono.
-- **MP3 coding traces**: the share of bands that fall onto an MP3 encoder's rounding grid.
-- **Treble roll-off**: how fast the level falls. Encoders and digital filters drop by hundreds of dB per octave; tape, microphones and analog filters by tens.
+- **MP3 coding traces**: the share of bands that fall onto an MP3 encoder's rounding grid. Genuine audio stays around 2 %, "within the normal range"; a file decoded from an MP3 shows far more, at one particular position.
+- **Treble roll-off** (called **Edge of the lowpass** when there is a cutoff): how fast the level falls. Encoders and digital filters drop by hundreds of dB per octave; tape, microphones and analog filters by tens.
 
 The **Reasoning** section then walks through the verdict step by step, and the **Conclusion** sums it up. **Copy report** puts it all on the clipboard, ready to paste into a forum post or a message to the person who sent you the show. **Spectrogram** opens the track's [spectrogram](Spectrograms).
 
-Here is the same report for a track decoded from an MP3: the measurements disagree with a lossless source, and the MP3 traces settle it.
+Here is a report for a track decoded from an MP3. Its cutoff at 20.4 kHz could pass for a converter's filter, but the encoder holes, the digital silence above the cutoff and the edge of the lowpass (over 2 000 dB per octave) all point to an encoder, and the MP3 traces settle it: 12.6 % of the bands match, 31 standard deviations above chance. The cutoff points to an MP3 at about 320 kbps.
 
 ![Lossless? report for a track decoded from an MP3](https://raw.githubusercontent.com/bootleg-toolbox-group/bootleg-toolbox/main/docs/screenshots/report.png)
 
