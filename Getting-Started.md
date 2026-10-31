@@ -25,7 +25,7 @@ gh attestation verify bootleg-toolbox.exe --repo bootleg-toolbox-group/bootleg-t
 
 ## First steps
 
-![The empty window, ready for a drop](https://raw.githubusercontent.com/bootleg-toolbox-group/bootleg-toolbox/main/docs/screenshots/start.png)
+![The empty window, ready for a drop](https://raw.githubusercontent.com/bootleg-toolbox-group/bootleg-toolbox/main/docs/screenshots/start.png?v=2)
 
 Bootleg Toolbox is a single file: run it, and drop show folders or audio files on the window. A new drop replaces the list; hold **Ctrl** while dropping to add to it instead.
 
