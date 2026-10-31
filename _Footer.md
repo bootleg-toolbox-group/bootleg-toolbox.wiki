@@ -1,0 +1,1 @@
+Bootleg Toolbox is free and open source (GPL-3.0) · [Releases](https://github.com/bootleg-toolbox-group/bootleg-toolbox/releases) · [Issues](https://github.com/bootleg-toolbox-group/bootleg-toolbox/issues)
