@@ -1,6 +1,6 @@
 **Bootleg Toolbox** is a free, open-source desktop program for collectors of lossless concert recordings. It covers the everyday jobs traders use Trader's Little Helper for, and adds a few things TLH never had.
 
-![The main window](https://raw.githubusercontent.com/bootleg-toolbox-group/bootleg-toolbox/main/docs/screenshots/main.png)
+![The Bootleg Toolbox window, ready for a drop](https://raw.githubusercontent.com/bootleg-toolbox-group/bootleg-toolbox/main/docs/screenshots/start.png)
 
 It is a single executable for Windows and Linux, with nothing to install: you don't need flac, shntool, ffmpeg or LAME, every decoder and encoder is built in.
 
