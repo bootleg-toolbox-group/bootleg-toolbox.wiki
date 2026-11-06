@@ -1,4 +1,4 @@
-![The Convert menu](https://raw.githubusercontent.com/bootleg-toolbox-group/bootleg-toolbox/main/docs/screenshots/convert-menu.png)
+![The Convert menu](https://raw.githubusercontent.com/bootleg-toolbox-group/bootleg-toolbox/main/docs/screenshots/convert-menu.png?v=3)
 
 Every conversion writes new files next to the originals, and each new file is checked before anything else happens.
 
@@ -18,4 +18,6 @@ When a conversion to FLAC is finished, Bootleg Toolbox asks what to do next. It 
 
 Some burning and SBE tools stumble on WAV files that are not canonical. **Clean WAV headers** rewrites them with only their format and their sound, in the canonical layout: extra chunks (LIST, id3, bext…), non-standard headers and stray bytes are left out. The copies go to a **WAV-cleaned** folder and are checked to hold the same sound; the originals are not touched. The Result column lists what was removed from each file.
 
-The Convert menu also holds **Tag and rename from info file…** and **Get setlist from setlist.fm** (see [Tag and rename](Tag-and-Rename)), and **Extract DVD audio…** (see [DVDs](DVDs)).
+The Convert menu also holds **Tag and rename from info file…** and **Get setlist from setlist.fm** (see [Tag and rename](Tag-and-Rename)), and **Extract audio…** (see [DVDs and videos](DVDs)).
+
+MP3, MP2, AAC and Vorbis files are never converted to FLAC: that would only make a "fake lossless" copy of a lossy file.

@@ -13,7 +13,8 @@
 - [Conversions](Conversions)
 - [Tag and rename](Tag-and-Rename)
 - [Torrents](Torrents)
-- [DVDs](DVDs)
+- [DVDs and videos](DVDs)
+- [Share card](Share-Card)
 - [Settings](Settings)
 
 **Help**

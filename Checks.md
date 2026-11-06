@@ -1,4 +1,4 @@
-![The Check menu](https://raw.githubusercontent.com/bootleg-toolbox-group/bootleg-toolbox/main/docs/screenshots/check-menu.png)
+![The Check menu](https://raw.githubusercontent.com/bootleg-toolbox-group/bootleg-toolbox/main/docs/screenshots/check-menu.png?v=3)
 
 | Command | Shortcut | What it does |
 |---|---|---|
@@ -11,7 +11,7 @@
 | Show details | F8 | Reads the technical details of every file |
 | Media info | Ctrl+I | A MediaInfo-style summary, for DVDs and video files |
 
-Hover over a command for a short explanation of what it does.
+Hover over a command for a short explanation of what it does. The same commands are in the **Tools** menu and the right-click menu.
 
 **Verify checksums** checks every FFP, ST5, MD5 and SFV file it finds in the show. Each track shows which checksums passed ("MD5 OK, FFP OK, SFV OK"), and the show line sums it up ("All 54 checksums OK", or "No checksum file" when there is none). Checksum files made on Windows, with backslash paths and Windows-1252 names, are read correctly on both systems.
 
