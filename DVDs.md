@@ -1,6 +1,6 @@
 ## Media info
 
-![Media info for a concert DVD](https://raw.githubusercontent.com/bootleg-toolbox-group/bootleg-toolbox/main/docs/screenshots/mediainfo.png)
+![Media info for a concert DVD](https://raw.githubusercontent.com/bootleg-toolbox-group/bootleg-toolbox/main/docs/screenshots/mediainfo.png?v=3)
 
 Add a `VIDEO_TS` folder and the DVD joins the list, one row per title. MKV and MP4 concert videos are listed like audio files: their sound is read, checked and analysed like any track. **Media info** (Ctrl+I) gives a technical summary in the style of MediaInfo, ready to paste into a post:
 
@@ -15,7 +15,7 @@ Add a `VIDEO_TS` folder and the DVD joins the list, one row per title. MKV and M
 
 ## Extract audio
 
-![Extract audio window](https://raw.githubusercontent.com/bootleg-toolbox-group/bootleg-toolbox/main/docs/screenshots/extract.png)
+![Extract audio window](https://raw.githubusercontent.com/bootleg-toolbox-group/bootleg-toolbox/main/docs/screenshots/extract.png?v=3)
 
 **Extract audio…** (Convert menu) lists the audio tracks of each selected DVD title or video and lets you pick one. For a DVD, it gathers that track from all the VOB files of the title and writes one file per title in the DVD's folder; for an MKV or MP4 video, the file goes beside the video.
 

@@ -1,4 +1,4 @@
-![Tag and rename window](https://raw.githubusercontent.com/bootleg-toolbox-group/bootleg-toolbox/main/docs/screenshots/tag.png)
+![Tag and rename window](https://raw.githubusercontent.com/bootleg-toolbox-group/bootleg-toolbox/main/docs/screenshots/tag.png?v=3)
 
 Bootleg Toolbox reads the show's info file (the `.txt` that comes with it) and finds the artist, date, venue and tracklist. If the folder has several text files, pick the right one in **Info file**. The window shows what it found, so you can check and correct everything before anything is written:
 

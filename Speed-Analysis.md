@@ -1,4 +1,4 @@
-![Speed? results on several shows](https://raw.githubusercontent.com/bootleg-toolbox-group/bootleg-toolbox/main/docs/screenshots/speed-list.png)
+![Speed? results on several shows, in the compact view](https://raw.githubusercontent.com/bootleg-toolbox-group/bootleg-toolbox/main/docs/screenshots/speed-list.png?v=3)
 
 Many tapes in circulation play a little fast or slow, because the deck that recorded them and the one that played them back did not turn at the same speed. **Speed?** (Ctrl+P) estimates the error for every show and puts the result in the Speed column: "OK?" when nothing points to an error, "1.8 % slow?" or "2.5 % fast?" when something does. The question mark is deliberate: the estimate is a strong hint, not a proof, and the report says how much to trust it.
 

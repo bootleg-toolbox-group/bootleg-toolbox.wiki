@@ -49,6 +49,7 @@ The measurements follow in three cards, folded when there is nothing unusual in 
 
 **Stereo, FM and bits**
 - **19 kHz FM stereo pilot**: if the tone is there, the show was recorded off air, and its exact frequency measures the tape speed.
+- **Tone near 15.6 kHz**: a TV set's line frequency: the show was probably simulcast on TV, or a TV set was near the recorder.
 - **Stereo width**: how far the difference channel sits below the sum; concert mixes usually sit 4 to 10 dB below, and 20 dB or more is nearly mono.
 - **Bit depth** and **Bits really used**, for 24-bit files: whether the extra bits carry anything.
 
@@ -60,6 +61,6 @@ And a track recorded off air: the 19 kHz pilot tone shows as a thin line near th
 
 ## A whole show at once
 
-![Lossless? analysis of a whole show](https://raw.githubusercontent.com/bootleg-toolbox-group/bootleg-toolbox/main/docs/screenshots/lossless-show.png)
+![Lossless? analysis of a whole show](https://raw.githubusercontent.com/bootleg-toolbox-group/bootleg-toolbox/main/docs/screenshots/lossless-show.png?v=3)
 
-Click the verdict on a show line to get the analysis of the whole show: every track with its verdict and a **See more** button, then the reasoning ("25 track(s) analysed: 16 Lossy, 7 Lossy (MP3 traces), 2 Likely lossless") with the explanation for a typical track.
+Click the verdict on a show line to get the analysis of the whole show: every track with its verdict, its key figures and a **See more** button, then the reasoning ("4 track(s) analysed: 4 Lossy (MP3 traces)") with the explanation for a typical track.
