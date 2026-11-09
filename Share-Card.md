@@ -5,11 +5,12 @@ A share card is a picture of a show to post with it, on a tracker, a forum or in
 ## What it says
 
 - **The show**: artist, date and venue, read from the info file, the folder name or the tags.
-- **Badges**: the recording source (SBD, AUD, FM…) when the folder name or the info file gives it, the format, the number of tracks and the length.
+- **Badges**: the recording source (SBD, AUD, FM…) when the folder name or the info file gives it, the format, the number of tracks and the length, and **Tagged** when every track is a FLAC file with its artist, title and track number in its tags.
 - **The checks run on the show in this session**, each with its outcome in green, yellow or red:
   - **Lossless?**, with the show's verdict ("Lossless origin", "Origin to check", "Lossy origin");
   - **Speed?** ("Right speed", "Speed to check");
-  - **Checksums verified** or **Decodes cleanly**, when Verify checksums or the decode test was the last task run on the show;
+  - **Checksums verified**, once Verify checksums has run on every file of the show;
+  - **Decodes cleanly**, once the decode test has run on every file of the show;
   - **CD-ready**, or **Gap risk if burned** when tracks have a sector boundary error before the last track of their disc.
 
   A check that was not run is left out: the card never shows a check as passed when it was not done. Run the checks first, then make the card.
@@ -20,4 +21,4 @@ A share card is a picture of a show to post with it, on a tracker, a forum or in
 
 ![The notification once the card is made](https://raw.githubusercontent.com/bootleg-toolbox-group/bootleg-toolbox/main/docs/screenshots/share-done.png?v=3)
 
-The card is a 1200 × 630 PNG, saved **beside** the show folder as `<folder> - card.png`, never inside it, so that it stays out of the show's checksums and torrent. **Open folder** in the notification opens that folder with the card selected. Cards can be made for up to 20 shows at once.
+The card is a 1200 × 630 PNG, saved **in** the show folder as `<folder> - card.png`, next to the tracks, so that it goes with the show into its torrent (the checksum files only list the audio). **Open folder** in the notification opens the folder with the card selected. Cards can be made for up to 20 shows at once.
