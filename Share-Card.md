@@ -1,4 +1,4 @@
-![A share card](https://raw.githubusercontent.com/bootleg-toolbox-group/bootleg-toolbox/main/docs/screenshots/share-card.png?v=3)
+![A share card](https://raw.githubusercontent.com/bootleg-toolbox-group/bootleg-toolbox/main/docs/screenshots/share-card.png?v=4)
 
 A share card is a picture of a show to post with it, on a tracker, a forum or in a message: what it is, and what was checked on it. **Share card…** is at the top of the right-click menu, in the **Tools** menu, and on the band shown at the end of a long task.
 
@@ -19,6 +19,6 @@ A share card is a picture of a show to post with it, on a tracker, a forum or in
 
 ## Where it goes
 
-![The notification once the card is made](https://raw.githubusercontent.com/bootleg-toolbox-group/bootleg-toolbox/main/docs/screenshots/share-done.png?v=3)
+![The notification once the card is made](https://raw.githubusercontent.com/bootleg-toolbox-group/bootleg-toolbox/main/docs/screenshots/share-done.png?v=4)
 
 The card is a 1200 × 630 PNG, saved **in** the show folder as `<folder> - card.png`, next to the tracks, so that it goes with the show into its torrent (the checksum files only list the audio). **Open folder** in the notification opens the folder with the card selected. Cards can be made for up to 20 shows at once.
